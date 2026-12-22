@@ -17,7 +17,7 @@
 
 Plug in a MIDI keyboard, play something, and see the music theory behind it in real time.
 
-**[Open it in your browser](https://dark-swordsman.github.io/music-theory-visualizer/)**
+**[Open it in your browser](https://musictheory.darkswordsman.com)**
 
 ![The dashboard showing a G7 chord in C major](docs/screenshot.png)
 
