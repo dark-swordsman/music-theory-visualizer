@@ -168,3 +168,4 @@ kbd { padding: 1px 6px; border: 1px solid #5a6476; border-radius: 4px; font: 13p
 }
 @media (max-width: 560px) { #help-panel dl { grid-template-columns: 1fr; gap: 2px; } #help-panel dd { margin-bottom: 8px; } }
 @media (max-width: 860px) { #guess { display: none; } }
+@media (max-width: 560px) { header { gap: 6px; } header button { padding: 7px 9px; } nav { gap: 0; } nav a { width: 32px; } }
