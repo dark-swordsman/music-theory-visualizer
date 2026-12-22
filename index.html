@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Music theory visualizer</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header>
+    <label>Home key <select id="key"></select></label>
+    <button id="relative"></button>
+    <span id="guess"></span>
+    <span id="status" role="status">Click a key on screen, or connect your keyboards.</span>
+    <button popovertarget="devices-panel">Devices</button>
+    <button id="connect" class="primary">Connect MIDI</button>
+  </header>
+
+  <main>
+    <section id="keyboard-panel">
+      <div id="keyboard"></div>
+      <p class="legend">
+        <span><i class="swatch home"></i>Home note</span>
+        <span><i class="swatch scale"></i>In the key</span>
+        <span><i class="swatch on"></i>Playing</span>
+        <span><i class="swatch out"></i>Playing, outside the key</span>
+        <span><i class="swatch sustained"></i>Paler: held by the pedal</span>
+        <span><i class="swatch preview"></i>Chord to try</span>
+      </p>
+    </section>
+
+    <section id="now">
+      <div id="headline"></div>
+      <div id="notes"></div>
+      <div id="detail"></div>
+    </section>
+
+    <section id="scale-panel">
+      <div class="title"><h2 id="scale-title"></h2><button class="help" popovertarget="scale-hint" aria-label="About scales">?</button></div>
+      <div id="scale"></div>
+      <p class="popup" id="scale-hint" popover></p>
+    </section>
+
+    <section id="chords-panel">
+      <div class="title"><h2 id="chords-title"></h2><button class="help" popovertarget="chords-hint" aria-label="About these chords">?</button></div>
+      <div id="chords"></div>
+      <p class="popup" id="chords-hint" popover>These are what you get by stacking every other note of the scale. Capital numerals are major, lowercase are minor, ° is diminished. Click one to mark its notes on the keyboard, then play it.</p>
+    </section>
+
+    <section id="fifths-panel">
+      <div class="title"><h2>Circle of fifths</h2><button class="help" popovertarget="fifths-hint" aria-label="About the circle of fifths">?</button></div>
+      <svg id="fifths" viewBox="-160 -160 320 320" role="group" aria-label="Circle of fifths. Choose a key."></svg>
+      <p class="popup" id="fifths-hint" popover>Neighbors share all but one note. The shaded group is your key's six main chords, always side by side. Dots mark the notes you play. Click any key to make it home.</p>
+    </section>
+
+    <section id="chromatic-panel">
+      <div class="title"><h2>Chromatic circle</h2><button class="help" popovertarget="chromatic-hint" aria-label="About the chromatic circle">?</button></div>
+      <svg id="chromatic" viewBox="-160 -160 320 320" role="img" aria-label="All twelve notes in order, showing the scale and the notes being played"></svg>
+      <p class="popup" id="chromatic-hint" popover>All 12 notes in piano order, one half step apart. What you play draws a shape: every major chord has the same shape, just rotated. Minor chords are its mirror image.</p>
+    </section>
+  </main>
+
+  <div class="popup" id="devices-panel" popover>
+    <h2>MIDI devices</h2>
+    <ul id="devices"></ul>
+    <p class="hint">The light flashes on any message. Tick a device to use its notes. Channel 10 (usually drum pads) only appears in the log. Middle C is C4 here; some programs, such as FL Studio, call it C5.</p>
+    <ol id="log"></ol>
+  </div>
+</body>
+</html>

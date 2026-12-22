@@ -1,0 +1,5 @@
+# Private notes
+*.local.md
+
+node_modules/
+.claude/

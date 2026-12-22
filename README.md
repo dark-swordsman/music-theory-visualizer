@@ -1,0 +1,68 @@
+<h1 align="center">Music Theory Visualizer</h1>
+
+<p align="center">
+  <a href="https://github.com/dark-swordsman/music-theory-visualizer/releases"><img src="https://img.shields.io/github/v/release/dark-swordsman/music-theory-visualizer?label=version" alt="Version" width="192"></a>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/rhZ2mUX5Qb"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://ko-fi.com/darkswordsman"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=kofi&logoColor=white" alt="Ko-fi"></a>
+  <a href="https://www.patreon.com/cw/darksw"><img src="https://img.shields.io/badge/Patreon-Support-F96854?logo=patreon&logoColor=white" alt="Patreon"></a>
+</p>
+
+> [!WARNING]
+> **Vibecoded:** this project is written by AI. It's also in very early development, so expect bugs, and double-check
+> the music theory before relying on it.
+> [Report anything wrong here](https://github.com/dark-swordsman/music-theory-visualizer/issues).
+
+Plug in a MIDI keyboard, play something, and see the music theory behind it in real time.
+
+**[Open it in your browser](https://dark-swordsman.github.io/music-theory-visualizer/)**
+
+![The dashboard showing a G7 chord in C major](docs/screenshot.png)
+
+## What it shows
+
+Pick a home key and play. Everything updates together:
+
+- **Now playing:** your notes, the interval or chord they make, and its role in the key
+- **Keyboard:** which keys belong to the scale, numbered from the home note
+- **Scale:** the whole and half steps that make it major or minor
+- **Chords in the key:** what each one does, and which notes to press
+- **Circle of fifths:** how keys and chords relate
+- **Chromatic circle:** the shape your chord makes
+
+It also suggests a key based on what you've been playing. No MIDI keyboard? Click the one on screen.
+
+The page makes no sound, so use your instrument or a DAW for that. Your playing stays in your browser.
+
+## New to music theory?
+
+Start in C major and take it in this order:
+
+1. **Home key and scale.** Play the numbered keys from 1 up to the next 1. Switch to C minor and hear what changes.
+2. **Chords in the key.** Click a chord to mark its notes on the keyboard, then play it.
+3. **Tension and home.** Play I, IV, V, I (C, F, G, C) and listen for V pulling back to I.
+4. **Circle of fifths.** The chords you just played sit side by side on it.
+
+## Browser support
+
+Developed and tested in Firefox on Linux. Chrome-based browsers also support MIDI but haven't been tested. Safari has
+no MIDI support, though the on-screen keyboard should still work.
+
+Your browser will ask for permission to use MIDI. On the hosted site, Firefox may ask you to install a small
+site-permission add-on.
+
+## Run it locally
+
+You need Python 3 for the local server and Node.js for `npm`. There are no packages to install.
+
+```sh
+git clone https://github.com/dark-swordsman/music-theory-visualizer.git
+cd music-theory-visualizer
+npm start
+```
+
+Then open <http://localhost:8137>. Run the tests with `npm test`.
+
+What's planned, and how the page decides what to show, is in [docs/design.md](docs/design.md).
