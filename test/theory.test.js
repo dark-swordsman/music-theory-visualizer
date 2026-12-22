@@ -80,6 +80,21 @@ test('spells chord notes from the chord, not just the key', () => {
   assert.equal(names(chord([56, 60, 63]).notes), 'A♭ C E♭');
 });
 
+test('a chord root in the scale keeps its scale name', () => {
+  assert.equal(chord([60, 63, 66, 69]).name, 'Cdim7');
+  for (const mode of ['major', 'minor']) {
+    for (let position = 0; position < 12; position++) {
+      const key = { position, mode };
+      for (const root of scale(key)) {
+        for (const shape of [[0, 4, 7], [0, 3, 7], [0, 3, 6], [0, 4, 8], [0, 3, 6, 9], [0, 4, 7, 10]]) {
+          const notes = shape.map((n) => 48 + pitchClass(root) + n);
+          assert.equal(noteName(findChords(notes, key)[0].notes[0]), noteName(root));
+        }
+      }
+    }
+  }
+});
+
 test('chords in major and minor keys', () => {
   const list = (key) => chordsInKey(key).map((c) => `${c.roman}=${c.name}`).join(' ');
   assert.equal(list(C), 'I=C ii=Dm iii=Em IV=F V=G vi=Am vii°=Bdim');

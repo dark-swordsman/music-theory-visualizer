@@ -79,12 +79,13 @@ const CHORDS = [
 ].map(([suffix, quality, offsets, triad = null, seventh = '']) =>
   ({ suffix, quality, offsets: [0, ...offsets], triad, seventh }));
 
-// Of the two ways to name a root (such as G♯ or A♭), pick the one whose chord notes sit closest to the key.
+// A root in the scale keeps its scale name. Otherwise, of the ways to name it (such as G♯ or A♭),
+// pick the one whose chord notes sit closest to the key.
 function spellChord(rootPc, offsets, key) {
   const centre = majorFifth(key.position) + 2;
   const cost = (root) => offsets.reduce((sum, o) => sum + Math.abs(root + o - centre), 0);
   const near = spell(rootPc, key);
-  const root = [near, near - 12, near + 12].reduce((best, r) => (cost(r) < cost(best) ? r : best));
+  const root = degree(rootPc, key) ? near : [near, near - 12, near + 12].reduce((best, r) => (cost(r) < cost(best) ? r : best));
   return offsets.map((o) => root + o);
 }
 
