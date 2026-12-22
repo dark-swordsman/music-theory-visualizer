@@ -14,6 +14,7 @@
     <span id="guess"></span>
     <span id="status" role="status">Click a key on screen, or connect your keyboards.</span>
     <button popovertarget="help-panel">Help</button>
+    <button popovertarget="sources-panel">Sources</button>
     <button popovertarget="devices-panel">Devices</button>
     <button id="connect" class="primary">Connect MIDI</button>
     <nav aria-label="Project links">
@@ -74,7 +75,7 @@
     </section>
   </main>
 
-  <div class="popup" id="help-panel" popover>
+  <div class="popup guide" id="help-panel" popover>
     <div class="title"><h2>Help</h2><button popovertarget="help-panel" popovertargetaction="hide">Close</button></div>
 
     <h3>Getting started</h3>
@@ -124,6 +125,33 @@
     </ul>
     <p>"Sounds like" guesses the key from what you just played. It can be wrong, so it never changes your key by itself.</p>
     <p>Found a mistake? <a href="https://github.com/dark-swordsman/music-theory-visualizer/issues" target="_blank" rel="noopener">Report it on GitHub</a>. This project is written by AI, so double-check anything important.</p>
+  </div>
+
+  <div class="popup guide" id="sources-panel" popover>
+    <div class="title"><h2>Sources and credits</h2><button popovertarget="sources-panel" popovertargetaction="hide">Close</button></div>
+
+    <h3>Where the theory comes from</h3>
+    <p>The scales, chords and explanations here are standard music theory, written by an AI (Claude) from its general knowledge. They weren't taken from a particular book or website, and a person hasn't checked them all yet. You can follow <a href="https://github.com/dark-swordsman/music-theory-visualizer/issues/1" target="_blank" rel="noopener">the checking on GitHub</a>.</p>
+
+    <h3>Research used</h3>
+    <ul>
+      <li>The "Sounds like" key guess uses listener ratings from Krumhansl, C. L., &amp; Kessler, E. J. (1982). <a href="https://doi.org/10.1037/0033-295X.89.4.334" target="_blank" rel="noopener">Tracing the dynamic changes in perceived tonal organization in a spatial representation of musical keys</a>. <i>Psychological Review, 89</i>(4), 334–368.</li>
+    </ul>
+
+    <h3>Learn more</h3>
+    <p>Good places to keep learning, or to double-check this page. They aren't connected to this project.</p>
+    <ul>
+      <li><a href="https://learningmusic.ableton.com/" target="_blank" rel="noopener">Learning Music</a> by Ableton: interactive basics in the browser, with sound</li>
+      <li><a href="https://www.musictheory.net/lessons" target="_blank" rel="noopener">musictheory.net</a>: short step-by-step lessons, plus <a href="https://www.musictheory.net/exercises" target="_blank" rel="noopener">exercises</a></li>
+      <li><a href="https://www.teoria.com/en/tutorials/" target="_blank" rel="noopener">teoria</a>: tutorials and ear training</li>
+      <li><a href="https://viva.pressbooks.pub/openmusictheory/" target="_blank" rel="noopener">Open Music Theory</a>: a free, in-depth college textbook</li>
+    </ul>
+
+    <h3>Built with</h3>
+    <ul>
+      <li>The <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_MIDI_API" target="_blank" rel="noopener">Web MIDI API</a>, which lets browsers read MIDI keyboards</li>
+      <li>GitHub's logo from <a href="https://primer.style/octicons/" target="_blank" rel="noopener">Octicons</a>. The logo is a GitHub trademark.</li>
+    </ul>
   </div>
 
   <div class="popup" id="devices-panel" popover>

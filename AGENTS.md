@@ -18,6 +18,7 @@ Read [docs/design.md](docs/design.md) first. It has the roadmap, the behavior ru
 - **Never change the user's key automatically.** Only suggest one.
 - **Fit the window.** The page shouldn't scroll at normal window sizes. Cards are size containers, so size their contents with `cqw` and `cqh`.
 - **Explain new terms.** Update the help pop-up in `index.html` when you add a feature or a theory term.
+- **Credit honestly.** List a source in the Sources pop-up only as "used" if it really was. Keep further reading separate.
 - **Use relative paths** for the page's own files, so it works on any address.
 - **No personal information.** Don't commit names, emails, local paths or details of someone's equipment. Private notes go in `*.local.md`, which git ignores.
 

@@ -141,16 +141,16 @@ svg text.minor { font-size: 12px; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 #devices label { display: flex; align-items: center; gap: 12px; padding: 8px 0; cursor: pointer; }
 #devices .reason { margin-left: auto; color: var(--dim); font-size: 14px; }
-#help-panel { width: min(760px, 94vw); padding-top: 0; }
-#help-panel .title { position: sticky; top: 0; padding: 14px 0 10px; background: var(--raised); }
-#help-panel h3 { margin: 20px 0 6px; font-size: 16px; color: var(--home); }
-#help-panel p { margin: 8px 0; }
-#help-panel li { margin: 4px 0; }
-#help-panel ol { padding-left: 24px; list-style: decimal; }
-#help-panel dl { display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin: 0; }
-#help-panel dt { font-weight: 600; }
-#help-panel dd { margin: 0; }
-#help-panel a { color: var(--on); }
+.popup.guide { width: min(760px, 94vw); padding-top: 0; }
+.guide .title { position: sticky; top: 0; padding: 14px 0 10px; background: var(--raised); }
+.guide h3 { margin: 20px 0 6px; font-size: 16px; color: var(--home); }
+.guide p { margin: 8px 0; }
+.guide li { margin: 4px 0; }
+.guide ol { padding-left: 24px; list-style: decimal; }
+.guide dl { display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin: 0; }
+.guide dt { font-weight: 600; }
+.guide dd { margin: 0; }
+.guide a { color: var(--on); }
 kbd { padding: 1px 6px; border: 1px solid #5a6476; border-radius: 4px; font: 13px ui-monospace, monospace; }
 .light { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #444b59; }
 .light.active { background: #5be37d; box-shadow: 0 0 8px #5be37d; }
@@ -166,6 +166,7 @@ kbd { padding: 1px 6px; border: 1px solid #5a6476; border-radius: 4px; font: 13p
   header { flex-wrap: wrap; gap: 8px; }
   #status { flex-basis: 100%; order: 1; text-align: left; }
 }
-@media (max-width: 560px) { #help-panel dl { grid-template-columns: 1fr; gap: 2px; } #help-panel dd { margin-bottom: 8px; } }
+@media (max-width: 560px) { .guide dl { grid-template-columns: 1fr; gap: 2px; } .guide dd { margin-bottom: 8px; } }
 @media (max-width: 860px) { #guess { display: none; } }
-@media (max-width: 560px) { header { gap: 6px; } header button { padding: 7px 9px; } nav { gap: 0; } nav a { width: 32px; } }
+@media (max-width: 1100px) { header { gap: 6px; } header :is(button, select) { padding: 7px 9px; font-size: 15px; } nav { gap: 0; } nav a { width: 32px; } }
+@media (max-width: 560px) { header { font-size: 14px; } header :is(button, select) { padding: 6px 7px; font-size: 14px; } nav a { width: 28px; } }

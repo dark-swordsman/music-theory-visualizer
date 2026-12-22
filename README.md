@@ -68,6 +68,13 @@ Then open <http://localhost:8137>. Run the tests with `npm test`.
 
 What's planned, and how the page decides what to show, is in [docs/design.md](docs/design.md).
 
+## Sources
+
+The theory is standard music theory written by an AI from general knowledge, not taken from a particular source, and
+[hasn't been fully checked by a person yet](https://github.com/dark-swordsman/music-theory-visualizer/issues/1). The key
+guess uses ratings from [Krumhansl & Kessler (1982)](https://doi.org/10.1037/0033-295X.89.4.334). The **Sources** button
+on the page has full credits and links for learning more.
+
 ## License
 
 [MIT](LICENSE)
