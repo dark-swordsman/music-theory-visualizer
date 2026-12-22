@@ -59,7 +59,7 @@ export function buildKeyboard(press, release) {
     if (!black) whites++;
     const mark = el('span', 'mark');
     node.append(mark);
-    node.onpointerdown = (e) => { node.setPointerCapture(e.pointerId); press(note); };
+    node.onpointerdown = (e) => { node.setPointerCapture(e.pointerId); press(note, e.shiftKey); };
     node.onpointerup = node.onpointercancel = () => release(note);
     keys.set(note, { node, mark, black });
     $('keyboard').append(node);

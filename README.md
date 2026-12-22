@@ -32,7 +32,8 @@ Pick a home key and play. Everything updates together:
 - **Circle of fifths:** how keys and chords relate
 - **Chromatic circle:** the shape your chord makes
 
-It also suggests a key based on what you've been playing. No MIDI keyboard? Click the one on screen.
+It also suggests a key based on what you've been playing. No MIDI keyboard? Click the one on screen, and hold Shift while clicking to
+build a chord.
 
 The page makes no sound, so use your instrument or a DAW for that. Your playing stays in your browser.
 

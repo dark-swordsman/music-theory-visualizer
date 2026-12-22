@@ -200,8 +200,24 @@ async function connect() {
 
 // Start ---------------------------------------------------------------------
 
-const screenNote = (type) => (note) => play('screen', { type, channel: 1, note, velocity: 100 });
-buildKeyboard(screenNote('noteon'), screenNote('noteoff'));
+// On-screen piano: shift-click holds a note or lets it go. A plain click or Escape lets them all go.
+const held = new Set();
+const screenNote = (type, note) => play('screen', { type, channel: 1, note, velocity: 100 });
+
+function releaseHeld() {
+  for (const note of held) screenNote('noteoff', note);
+  held.clear();
+}
+
+function pressScreenKey(note, shift) {
+  if (!shift) releaseHeld();
+  else if (held.delete(note)) return screenNote('noteoff', note);
+  else held.add(note);
+  screenNote('noteon', note);
+}
+
+buildKeyboard(pressScreenKey, (note) => { if (!held.has(note)) screenNote('noteoff', note); });
+addEventListener('keydown', (e) => { if (e.key === 'Escape') releaseHeld(); });
 buildFifths(setKey);
 buildKeyMenu();
 setKey(key);
