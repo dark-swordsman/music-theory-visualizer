@@ -35,6 +35,9 @@ Pick a home key and play. Everything updates together:
 It also suggests a key based on what you've been playing. No MIDI keyboard? Click the one on screen, and hold Shift while clicking to
 build a chord.
 
+**Themes:** pick from seven, including light, high contrast and color-blind friendly ones, or make your own under
+**Theme**. Your themes are saved in your browser.
+
 The page makes no sound, so use your instrument or a DAW for that. Your playing stays in your browser.
 
 ## New to music theory?

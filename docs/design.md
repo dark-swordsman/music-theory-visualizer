@@ -8,6 +8,7 @@ Make music theory something you explore by playing: play, see the notes and thei
 
 - [x] Live MIDI input and a device list
 - [x] Key, scale, chords in the key, circle of fifths and chromatic circle
+- [x] Themes and a theme editor
 - [ ] Piano roll showing what you just played
 - [ ] Adjustable dashboard: show, hide and rearrange cards
 
@@ -48,6 +49,8 @@ Plain HTML, CSS and JavaScript modules, with no build step or dependencies.
 | [src/theory.js](../src/theory.js) | Keys, scales, chords, note naming and key guessing |
 | [src/midi.js](../src/midi.js) | Reading MIDI messages and tracking held notes |
 | [src/views.js](../src/views.js) | Drawing each card |
+| [src/themes.js](../src/themes.js) | Theme colors, color names and readability checks |
+| [src/theme-panel.js](../src/theme-panel.js) | Choosing and editing themes |
 | [src/app.js](../src/app.js) | Shared state, MIDI connection and settings |
 
-The first two don't touch the browser, so they're covered by the tests in [test](../test).
+`theory.js`, `midi.js` and `themes.js` don't touch the browser, so they're covered by the tests in [test](../test).

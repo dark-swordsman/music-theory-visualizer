@@ -1,5 +1,6 @@
 import { NoteTracker, PAD_CHANNEL, defaultRole, octave, parseMessage, pitchName, stableName } from './midi.js';
 import { KeyGuesser, findChords, keyName, pitchClass, relativeKey } from './theory.js';
+import { buildThemePanel } from './theme-panel.js';
 import { buildFifths, buildKeyboard, draw, drawKey, el } from './views.js';
 
 const $ = (id) => document.getElementById(id);
@@ -220,6 +221,7 @@ buildKeyboard(pressScreenKey, (note) => { if (!held.has(note)) screenNote('noteo
 addEventListener('keydown', (e) => { if (e.key === 'Escape') releaseHeld(); });
 buildFifths(setKey);
 buildKeyMenu();
+buildThemePanel();
 setKey(key);
 $('connect').onclick = connect;
 

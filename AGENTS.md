@@ -16,6 +16,7 @@ Read [docs/design.md](docs/design.md) first. It has the roadmap, the behavior ru
 - **Spell notes by context.** Use the line-of-fifths helpers in `src/theory.js` for note names shown in the theory views. Don't use a fixed list of 12 names: F♯ and G♭ aren't interchangeable.
 - **Share one state.** Every view draws from the state passed to `draw()` in `src/views.js`, so all of them update together.
 - **Never change the user's key automatically.** Only suggest one.
+- **Use theme colors.** In `src/style.css`, use the variables in `:root`, never fixed colors. Don't name colors in text: users can change them. `data-color` fills in the current name. The default theme is in both `src/themes.js` and `:root`, and a test keeps them matched.
 - **Fit the window.** The page shouldn't scroll at normal window sizes. Cards are size containers, so size their contents with `cqw` and `cqh`.
 - **Explain new terms.** Update the help pop-up in `index.html` when you add a feature or a theory term.
 - **Credit honestly.** List a source in the Sources pop-up only as "used" if it really was. Keep further reading separate.
