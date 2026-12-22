@@ -51,8 +51,8 @@ Start in C major and take it in this order:
 Developed and tested in Firefox on Linux. Chrome-based browsers also support MIDI but haven't been tested. Safari has
 no MIDI support, though the on-screen keyboard should still work.
 
-Your browser will ask for permission to use MIDI. On the hosted site, Firefox may ask you to install a small
-site-permission add-on.
+Your browser will ask for permission to use MIDI. On the hosted site, Firefox shows a warning and
+asks to add a site permission: continue through it to connect.
 
 ## Run it locally
 
@@ -67,3 +67,7 @@ npm start
 Then open <http://localhost:8137>. Run the tests with `npm test`.
 
 What's planned, and how the page decides what to show, is in [docs/design.md](docs/design.md).
+
+## License
+
+[MIT](LICENSE)
