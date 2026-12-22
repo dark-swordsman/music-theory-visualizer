@@ -2,7 +2,7 @@
 
 A web page that shows the music theory behind what you play on a MIDI keyboard. It's for beginners, so correct theory and plain wording matter most.
 
-Read [docs/design.md](docs/design.md) first. It has the roadmap, the behavior rules and what each file does.
+Read [docs/design.md](docs/design.md) first. It has the roadmap, the behavior rules and what each file does. [docs/how-it-works.md](docs/how-it-works.md) explains the theory logic step by step: update it when you change that logic or the chord descriptions.
 
 ## Commands
 

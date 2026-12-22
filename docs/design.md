@@ -19,6 +19,8 @@ Ideas for later:
 
 ## How it behaves
 
+This is the short version. [How it works](how-it-works.md) explains the logic in full.
+
 - **The key is always your choice.** The guess from recent playing is only a suggestion.
 - **Minor means natural minor.** The major V chord is listed too, because raising the 7th is so common.
 - **Notes are named by context.** F♯ and G♭ are the same piano key but mean different things. Chord notes are spelled from the chord, so E major is E G♯ B even in C major.

@@ -66,7 +66,8 @@ npm start
 
 Then open <http://localhost:8137>. Run the tests with `npm test`.
 
-What's planned, and how the page decides what to show, is in [docs/design.md](docs/design.md).
+[How it works](docs/how-it-works.md) explains how your notes become chord names and descriptions, and where the rules
+came from. What's planned is in [docs/design.md](docs/design.md).
 
 ## Sources
 
