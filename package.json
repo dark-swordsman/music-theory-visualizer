@@ -1,6 +1,6 @@
 {
   "name": "music-theory-visualizer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "See the music theory behind what you play, live from a MIDI keyboard.",
   "license": "MIT",
   "private": true,
